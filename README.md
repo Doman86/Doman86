@@ -9,13 +9,13 @@ html
 
 <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20DEVELOPMENT-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MODE-CREATIVE-FACC15?style=for-the-badge&logoColor=black"/>
-<img src="https://komarev.com/ghpvc/?username=Doman86&style=for-the-badge&color=1D4ED8&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=DOMAN86&style=for-the-badge&color=1D4ED8&label=PROFILE+VIEWS"/>
 
 <br><br>
 
-<a href="https://github.com/Doman86">GITHUB PROFILE</a>
+<a href="https://github.com/DOMAN86">GITHUB PROFILE</a>
 &nbsp; • &nbsp;
-<a href="https://github.com/Doman86?tab=repositories">ALL PROJECTS</a>
+<a href="https://github.com/DOMAN86?tab=repositories">ALL PROJECTS</a>
 
 </div>
 
@@ -25,7 +25,7 @@ html
 <tr>
 <td width="65%" valign="middle">
 
-## ⚡ WHO IS DOMA.86?
+## ⚡ WHO IS DOMAN.86?
 
 Welcome to my digital space.
 
@@ -43,7 +43,7 @@ I enjoy learning new technologies, experimenting with ideas, and building digita
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/Doman86.png" width="180" alt="DOMA.86 Profile"/>
+<img src="https://github.com/DOMAN86.png" width="180" alt="DOMA.86 Profile"/>
 
 ### DOMA.86
 
@@ -81,20 +81,20 @@ I enjoy learning new technologies, experimenting with ideas, and building digita
 
 <div align="center">
 
-<a href="https://github.com/Doman86/wagir-surat">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Doman86&repo=wagir-surat&theme=github_dark&hide_border=true&title_color=FACC15&icon_color=60A5FA&bg_color=080D19"/>
+<a href="https://github.com/DOMAN86/wagir-surat">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=DOMAN86&repo=wagir-surat&theme=github_dark&hide_border=true&title_color=FACC15&icon_color=60A5FA&bg_color=080D19"/>
 </a>
 
-<a href="https://github.com/Doman86/Biodata">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Doman86&repo=Biodata&theme=github_dark&hide_border=true&title_color=FACC15&icon_color=60A5FA&bg_color=080D19"/>
+<a href="https://github.com/DOMAN86/Biodata">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=DOMAN86&repo=Biodata&theme=github_dark&hide_border=true&title_color=FACC15&icon_color=60A5FA&bg_color=080D19"/>
 </a>
 
-<a href="https://github.com/Doman86/ismaza">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Doman86&repo=ismaza&theme=github_dark&hide_border=true&title_color=FACC15&icon_color=60A5FA&bg_color=080D19"/>
+<a href="https://github.com/DOMAN86/ismaza">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=DOMAN86&repo=ismaza&theme=github_dark&hide_border=true&title_color=FACC15&icon_color=60A5FA&bg_color=080D19"/>
 </a>
 
-<a href="https://github.com/Doman86/latihanUKK">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Doman86&repo=latihanUKK&theme=github_dark&hide_border=true&title_color=FACC15&icon_color=60A5FA&bg_color=080D19"/>
+<a href="https://github.com/DOMAN86/latihanUKK">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=DOMAN86&repo=latihanUKK&theme=github_dark&hide_border=true&title_color=FACC15&icon_color=60A5FA&bg_color=080D19"/>
 </a>
 
 </div>
@@ -105,7 +105,7 @@ I enjoy learning new technologies, experimenting with ideas, and building digita
 
 <div align="center">
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Doman86&layout=default&langs_count=8&theme=github_dark&hide_border=true&bg_color=080D19&title_color=FACC15&text_color=CBD5E1"/>
+<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DOMAN86&layout=default&langs_count=8&theme=github_dark&hide_border=true&bg_color=080D19&title_color=FACC15&text_color=CBD5E1"/>
 
 </div>
 
@@ -115,11 +115,11 @@ I enjoy learning new technologies, experimenting with ideas, and building digita
 
 <div align="center">
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api?username=Doman86&show_icons=true&theme=github_dark&hide_border=true&bg_color=080D19&title_color=FACC15&icon_color=60A5FA&text_color=CBD5E1&include_all_commits=true&rank_icon=github"/>
+<img width="85%" src="https://github-readme-stats.vercel.app/api?username=DOMAN86&show_icons=true&theme=github_dark&hide_border=true&bg_color=080D19&title_color=FACC15&icon_color=60A5FA&text_color=CBD5E1&include_all_commits=true&rank_icon=github"/>
 
 <br><br>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=Doman86&theme=dark&hide_border=true&background=080D19&ring=FACC15&fire=60A5FA&currStreakLabel=FACC15&sideLabels=60A5FA"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=DOMAN86&theme=dark&hide_border=true&background=080D19&ring=FACC15&fire=60A5FA&currStreakLabel=FACC15&sideLabels=60A5FA"/>
 
 </div>
 
@@ -129,7 +129,7 @@ I enjoy learning new technologies, experimenting with ideas, and building digita
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Doman86&bg_color=080D19&color=60A5FA&line=FACC15&point=FFFFFF&area=true&hide_border=true&custom_title=DOMA.86%20ACTIVITY%20GRAPH"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DOMAN86&bg_color=080D19&color=60A5FA&line=FACC15&point=FFFFFF&area=true&hide_border=true&custom_title=DOMA.86%20ACTIVITY%20GRAPH"/>
 
 </div>
 
@@ -139,7 +139,7 @@ I enjoy learning new technologies, experimenting with ideas, and building digita
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/Doman86/Doman86/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+<img width="100%" src="https://raw.githubusercontent.com/DOMAN86/DOMAN86/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 
 </div>
 
