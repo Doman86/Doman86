@@ -1,4 +1,4 @@
-```html
+html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:000000&height=200&section=header&text=DOMAN86&fontSize=65&fontColor=00FFFF&animation=fadeIn" width="100%">
@@ -11,7 +11,7 @@
 
 ## > ABOUT ME
 
-```yaml
+yaml
 Name: Doman86
 Role: Developer Enthusiast
 Status: Always Learning
@@ -19,7 +19,6 @@ Interests:
   - Programming
   - Technology
   - Software Development
-```
 
 ## > TECH STACK
 
@@ -44,4 +43,3 @@ Interests:
 **CODE. CREATE. EXPLORE. REPEAT.**
 
 </div>
-```
